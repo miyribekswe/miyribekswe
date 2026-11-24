@@ -17,7 +17,7 @@
 ## 📸 About Me
 
 * 🔭 I’m AL-Horazimiy miyrasxorlari students
-* 🌱 I’m learning HTML & CSS
+* 🌱 I’m learning HTML & CSS and Java script Python
 * ⚡ I love clean UI and fast apps
 
 ---
