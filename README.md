@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C6FF&size=28&center=true&vCenter=true&width=500&lines=Hi+I'm+Miyirbek;Frontend+Developer;Welcome+to+my+GitHub" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00C6FF&size=28&center=true&vCenter=true&width=500&lines=Hi+I'm+Miyribek;Frontend+Developer;Welcome+to+my+GitHub" />
 </p>
 
 ---
