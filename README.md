@@ -13,10 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00C6FF&center=true&vCenter=true&width=435&lines=Python+Developer;Frontend+Developer;Always+Learning;Code+%7C+Build+%7C+Improve" />
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00C6FF&size=28&center=true&vCenter=true&width=500&lines=Hi+I'm+Miyribek;Frontend+Developer;Welcome+to+my+GitHub" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Hi+I'm+Miyribek;Welcome+to+my+GitHub;Python+Developer;Frontend+Developer;Always+Learning;Code+%7C+Build+%7C+Improve" />
 </p>
 
 ---
