@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Miyirbek&fontSize=50&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Miyribek&fontSize=50&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<h1 align="center">👋 Hi, I'm Miyirbek</h1>
+<h1 align="center">👋 Hi, I'm Miyribek</h1>
 
 <p align="center">
   🚀 Frontend Developer | 💻 Html css,Javascript,python Lover | 🎯 Always Learning
